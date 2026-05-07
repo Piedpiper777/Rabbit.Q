@@ -22,7 +22,6 @@ $skill installer hatch-pet
 
 #### 方式二：联系获取
 - 小红书ID：9627765211
-- 邮箱：1208496822@qq.com
 
 ### 3. 部署桌宠
 1. 将 wedp 格式的图像素材放入 `Rabbit.Q` 文件夹
